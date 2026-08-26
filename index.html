@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en" class="no-js" data-theme="emerald">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- SEO: these mirror CONFIG in script.js. Update both when rebranding.
+       (script.js also injects LocalBusiness structured data from CONFIG.) -->
+  <title>Specialty Auto Detailing — Mobile Car Detailing in St. Petersburg</title>
+  <meta name="description" content="Specialty Auto Detailing — premium mobile detailing & ceramic coating in St. Petersburg. Interior deep cleans, paint correction, ceramic & PPF. Rated 4.8★ by 83 customers." />
+  <meta name="theme-color" content="#080d0b" />
+  <link rel="canonical" href="https://www.example.com/" />
+
+  <!-- Open Graph / social preview. Replace URLs with your live domain in production. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Specialty Auto Detailing — Premium mobile detailing in St. Petersburg" />
+  <meta property="og:description" content="Specialty Auto Detailing — premium mobile detailing & ceramic coating in St. Petersburg. Interior deep cleans, paint correction, ceramic & PPF. Rated 4.8★ by 83 customers." />
+  <meta property="og:image" content="assets/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/favicon.svg" />
+
+  <!-- Fonts: display = Space Grotesk, body = Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Progressive-enhancement flags + fail-safe reveal (runs before paint). -->
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.remove('no-js'); d.classList.add('js');
+      try { if (matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('reduced'); } catch (e) {}
+      // If anything goes wrong, force all content visible after 4.5s.
+      setTimeout(function () { d.classList.add('reveal-all'); }, 4500);
+    })();
+  </script>
+
+  <!-- CDN libraries (enhancement only — the site renders fine without them). -->
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- =====================================================  HEADER / NAV  -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="Apex Auto Detailing home">
+        <img class="brand__mark" src="assets/favicon.svg" width="30" height="30" alt="" />
+        <span class="brand__name" id="brandName">Apex</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__links" id="navLinks"><!-- links injected from CONFIG.nav --></ul>
+      </nav>
+
+      <a class="btn btn--primary nav__cta desktop-only" id="navCall" href="#" data-magnetic>
+        <span data-ico="phone"></span><span>Call Now</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navPanel">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile menu panel (content mirrored from CONFIG) -->
+    <div class="header__nav-panel" id="navPanel">
+      <nav class="mnav" aria-label="Mobile"><ul id="navLinksMobile"></ul></nav>
+      <div class="mfoot">
+        <a class="btn btn--primary btn--lg" id="navCallMobile" href="#"><span data-ico="phone"></span><span>Call Now</span></a>
+        <div class="mfoot__meta" id="mobileMeta"></div>
+        <div class="mfoot__social" id="mobileSocial"></div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <span id="top"></span>
+
+    <!-- ==========================================================  HERO  -->
+    <section class="hero" id="hero" aria-label="Introduction">
+      <div class="hero__bg" aria-hidden="true"><div class="aurora"><span></span><span></span></div></div>
+
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="hero__kicker" data-hero style="--d:.05s">
+            <span class="pulse" aria-hidden="true"></span><span id="heroKicker">Mobile detailing · Tampa Bay</span>
+          </span>
+          <h1 id="heroHeadline">Showroom shine, delivered to your driveway.</h1>
+          <p class="hero__sub" data-hero style="--d:.32s" id="heroSub">Premium mobile detailing in Tampa Bay.</p>
+          <div class="hero__cta" data-hero style="--d:.44s">
+            <a class="btn btn--primary btn--lg" id="heroBook" href="#contact" data-magnetic><span data-ico="spark"></span><span>Book Now</span></a>
+            <a class="btn btn--ghost btn--lg" id="heroCall" href="#"><span data-ico="phone"></span><span id="heroCallText">Call us</span></a>
+          </div>
+          <div class="hero__proof" data-hero style="--d:.56s">
+            <span class="stars" id="heroStars" aria-hidden="true"></span>
+            <span id="heroTrust">4.9 · 327 5-star reviews · Serving Tampa, FL</span>
+          </div>
+        </div>
+
+        <div class="hero__showcase">
+          <!-- SWAP IMAGE: replace assets/hero.jpg (or set CONFIG.hero.image) with the shop's best car photo. -->
+          <div class="hero__card">
+            <img id="heroImg" class="hero__img" src="assets/hero.jpg" alt="A freshly detailed car with a flawless mirror finish" width="1920" height="1080" fetchpriority="high" decoding="async" />
+          </div>
+          <div class="hero__chip hero__chip--tr" id="heroChip1"></div>
+          <div class="hero__chip hero__chip--bl" id="heroChip2"></div>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#value" aria-label="Scroll down">
+        <span class="scroll-cue__mouse" aria-hidden="true"></span>
+        <span>Scroll</span>
+      </a>
+    </section>
+
+    <!-- =================================================  VALUE STATEMENT  -->
+    <section class="section value" id="value" aria-label="Our promise">
+      <div class="container">
+        <p class="value__text" id="valueText"><!-- lines injected from CONFIG.value --></p>
+      </div>
+    </section>
+
+    <!-- ========================================================  SERVICES  -->
+    <section class="section section--alt" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow" data-reveal>What we do</span>
+          <h2 class="section__title" id="services-title" data-reveal>Detailing done the <span class="hl">right way.</span></h2>
+          <p class="section__sub" data-reveal>Every service uses professional-grade products and a meticulous, multi-stage process — no shortcuts, no swirl marks, no compromises.</p>
+        </div>
+        <div class="grid-services" id="servicesGrid"><!-- cards injected from CONFIG.services --></div>
+      </div>
+    </section>
+
+    <!-- ===================================================  BEFORE / AFTER  -->
+    <section class="section" id="results" aria-labelledby="ba-title">
+      <div class="container ba-wrap">
+        <div class="ba-copy">
+          <span class="eyebrow" data-reveal>The difference</span>
+          <h2 class="section__title" id="ba-title" data-reveal>See the <span class="hl">transformation.</span></h2>
+          <p class="section__sub" data-reveal id="baText">Drag the slider to reveal what a full detail really does. This is a real, everyday result — not a lucky angle.</p>
+          <p class="ba-hint" data-reveal><span data-ico="drag"></span> Drag, tap, or use arrow keys</p>
+        </div>
+
+        <!-- ============================================================
+             SWAP IMAGES: drop the shop's real photos in as
+             assets/before.jpg (dirty/dull) and assets/after.jpg (detailed).
+             Keep them the SAME dimensions for a clean wipe. Paths live in
+             script.js -> CONFIG.beforeAfter.
+             ============================================================ -->
+        <div class="ba" id="ba" data-reveal data-cursor="Drag">
+          <img class="ba__img ba__before" id="baBefore" src="assets/before.jpg" alt="Car before detailing — dull and dirty" width="1400" height="1000" loading="lazy" decoding="async" />
+          <img class="ba__img ba__after" id="baAfter" src="assets/after.jpg" alt="Car after detailing — glossy and spotless" width="1400" height="1000" loading="lazy" decoding="async" />
+          <span class="ba__tag ba__tag--before" id="baBeforeLabel">Before</span>
+          <span class="ba__tag ba__tag--after" id="baAfterLabel">After</span>
+          <div class="ba__handle" id="baHandle" role="slider" tabindex="0" aria-label="Reveal the detailed result" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+            <span class="ba__knob" aria-hidden="true"><span data-ico="drag"></span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===========================================================  STATS  -->
+    <section class="section section--alt" id="why" aria-labelledby="stats-title">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <span class="eyebrow" data-reveal>Why drivers choose us</span>
+          <h2 class="section__title" id="stats-title" data-reveal>Trusted across Tampa Bay.</h2>
+        </div>
+        <div class="stats" id="statsGrid"><!-- injected from CONFIG.stats --></div>
+        <div class="badges" id="badges"><!-- injected from CONFIG.badges --></div>
+      </div>
+    </section>
+
+    <!-- =========================================================  GALLERY  -->
+    <section class="section" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow" data-reveal>Recent work</span>
+          <h2 class="section__title" id="gallery-title" data-reveal>A look at the <span class="hl">finish.</span></h2>
+          <p class="section__sub" data-reveal>Tap any photo to view it full-size. Real vehicles, real results from around the bay.</p>
+        </div>
+        <div class="gallery" id="galleryGrid"><!-- injected from CONFIG.gallery --></div>
+      </div>
+    </section>
+
+    <!-- =========================================================  PRICING  -->
+    <section class="section section--alt" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <span class="eyebrow" data-reveal>Packages</span>
+          <h2 class="section__title" id="pricing-title" data-reveal>Simple, honest pricing.</h2>
+          <p class="section__sub" data-reveal>Transparent packages for every vehicle. Custom quotes available for trucks, RVs and fleets.</p>
+        </div>
+        <div class="grid-pricing" id="pricingGrid"><!-- injected from CONFIG.plans --></div>
+      </div>
+    </section>
+
+    <!-- =========================================================  PROCESS  -->
+    <section class="section" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow" data-reveal>How it works</span>
+          <h2 class="section__title" id="process-title" data-reveal>Four steps to a <span class="hl">flawless</span> finish.</h2>
+        </div>
+        <div class="steps" id="processList"><!-- injected from CONFIG.process --></div>
+      </div>
+    </section>
+
+    <!-- ====================================================  TESTIMONIALS  -->
+    <section class="section section--alt" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <span class="eyebrow" data-reveal>Reviews</span>
+          <h2 class="section__title" id="reviews-title" data-reveal>What our customers say.</h2>
+        </div>
+      </div>
+      <div class="marquee" aria-label="Customer testimonials">
+        <div class="marquee__track" id="marqueeTrack"><!-- injected & duplicated from CONFIG.testimonials --></div>
+      </div>
+    </section>
+
+    <!-- ==================================================  CONTACT / BOOK  -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-wrap">
+        <div class="contact-copy">
+          <span class="eyebrow" data-reveal>Book your detail</span>
+          <h2 class="section__title" id="contact-title" data-reveal>Ready to make your car look <span class="hl">brand new?</span></h2>
+          <p class="section__sub" data-reveal>Send a request and we'll confirm your slot fast — usually within the hour during business hours. Prefer to talk? Call us directly.</p>
+          <div class="contact-list" id="contactList" data-reveal><!-- injected from CONFIG --></div>
+        </div>
+
+        <!-- ============================================================
+             BOOKING FORM
+             By default this opens the visitor's email app pre-filled to
+             CONFIG.email (works everywhere, zero setup). To collect leads in
+             a dashboard instead, set CONFIG.booking.formspree to your
+             Formspree endpoint (https://formspree.io/f/xxxxxxx) and the form
+             will POST there automatically.
+             ============================================================ -->
+        <form class="form" id="bookingForm" data-reveal novalidate>
+          <div class="form__row form__row--2">
+            <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required placeholder="Jane Doe" /></div>
+            <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required placeholder="(813) 555-0142" /></div>
+          </div>
+          <div class="form__row form__row--2">
+            <div class="field"><label for="f-vehicle">Vehicle</label><input id="f-vehicle" name="vehicle" type="text" required placeholder="2021 Tesla Model 3" /></div>
+            <div class="field"><label for="f-service">Service</label>
+              <select id="f-service" name="service" required><!-- options injected from CONFIG --></select>
+            </div>
+          </div>
+          <div class="field"><label for="f-date">Preferred date</label><input id="f-date" name="date" type="date" /></div>
+          <button class="btn btn--primary btn--lg btn--block" type="submit"><span data-ico="spark"></span><span>Request my booking</span></button>
+          <p class="form__note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================  FOOTER  -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__about">
+          <a class="brand" href="#top"><img class="brand__mark" src="assets/favicon.svg" width="30" height="30" alt="" /><span id="footerBrand">Apex Auto Detailing</span></a>
+          <p id="footerTagline">Premium mobile detailing & ceramic coating, brought to your door across Tampa Bay.</p>
+          <div class="footer__social" id="footerSocial"><!-- injected from CONFIG.social --></div>
+        </div>
+        <div class="footer__col">
+          <h4>Explore</h4>
+          <ul id="footerLinks"><!-- injected from CONFIG.nav --></ul>
+        </div>
+        <div class="footer__col">
+          <h4>Get in touch</h4>
+          <ul>
+            <li><a id="footerPhone" href="#">Call us</a></li>
+            <li><a id="footerEmail" href="#">Email us</a></li>
+            <li><span id="footerArea">Service area</span></li>
+            <li><span id="footerHours">Hours</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bar">
+        <span id="footerCopy">© Apex Auto Detailing</span>
+        <span>Detailing that speaks for itself.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===============================================  MOBILE CALL BAR  -->
+  <div class="callbar" id="callbar">
+    <a class="btn btn--primary btn--block btn--lg" id="callbarBtn" href="#"><span data-ico="phone"></span><span>Call Now</span></a>
+  </div>
+
+  <!-- =====================================================  LIGHTBOX  -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery image viewer">
+    <button class="lightbox__btn lightbox__close" id="lbClose" aria-label="Close"><span data-ico="close"></span></button>
+    <button class="lightbox__btn lightbox__prev" id="lbPrev" aria-label="Previous image"><span data-ico="arrowLeft"></span></button>
+    <img id="lbImg" alt="" />
+    <button class="lightbox__btn lightbox__next" id="lbNext" aria-label="Next image"><span data-ico="arrowRight"></span></button>
+  </div>
+
+  <noscript>
+    <style>[data-reveal]{opacity:1!important;transform:none!important}</style>
+    <p style="text-align:center;padding:16px;background:#12161d;color:#f3f6fb">This site is best viewed with JavaScript enabled. Please call us to book your detail.</p>
+  </noscript>
+</body>
+</html>
